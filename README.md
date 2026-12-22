@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Hero: retrato hecho 100% con caracteres de código (generado con tools/code_art.py) -->
-<img src="assets/hero.svg" width="100%" alt="Emanuel Cabrera — Full-Stack Developer. Retrato renderizado con caracteres de código" />
+<img src="assets/hero.svg" width="100%" alt="Enmanuel Cabrera — Full-Stack Developer. Retrato renderizado con caracteres de código" />
 
 </div>
 
