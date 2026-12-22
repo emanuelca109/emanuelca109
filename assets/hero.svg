@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" width="880" height="460" role="img" aria-label="Emanuel Cabrera — Full-Stack Developer. Retrato hecho con caracteres de código.">
-<title>Emanuel Cabrera — retrato hecho de código</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" width="880" height="460" role="img" aria-label="Enmanuel Cabrera — Full-Stack Developer. Retrato hecho con caracteres de código.">
+<title>Enmanuel Cabrera — retrato hecho de código</title>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#070a12"/><stop offset=".5" stop-color="#0c111c"/><stop offset="1" stop-color="#070a12"/>
@@ -32,7 +32,7 @@
 .name{font-size:30px;font-weight:800;fill:#00FF66;letter-spacing:1.5px;animation:pulse 3.5s ease-in-out infinite}
 @keyframes pulse{0%,100%{filter:drop-shadow(0 0 2px #00FF66)}50%{filter:drop-shadow(0 0 9px #00FF66) drop-shadow(0 0 16px rgba(0,255,102,.35))}}
 .sub{font-size:13.5px;fill:#58A6FF;font-weight:600}
-.kv{font-size:12.5px}
+.kv{font-size:12.5px;white-space:pre}
 .type{opacity:0;animation:show .01s forwards}
 @keyframes show{to{opacity:1}}
 .fade{opacity:0;animation:fade .8s ease-out forwards}
@@ -119,25 +119,25 @@
 
 <g class="mono">
   <g class="fade" style="animation-delay:1.15s">
-    <text x="369.11999999999995" y="96" class="name">EMANUEL CABRERA</text>
-    <text x="369.11999999999995" y="120" class="sub">// FULL-STACK DEVELOPER &amp; SOFTWARE ENGINEER</text>
+    <text x="369.11999999999995" y="96" class="name">ENMANUEL CABRERA</text>
+    <text x="369.11999999999995" y="120" class="sub">// DESARROLLADOR FULL-STACK · IA &amp; DATOS</text>
     <rect x="369.11999999999995" y="131" width="480.88000000000005" height="2" fill="url(#rule)"/>
   </g>
   <g class="fade" style="animation-delay:1.60s">
     <text x="369.11999999999995" y="166" font-size="13" font-weight="700" fill="#00FF66">┌──(emanuelca109@github)-[~]</text>
-    <text x="369.11999999999995" y="186" font-size="13" font-weight="700" fill="#00FF66">└─$ <tspan fill="#79C0FF">whoami</tspan> <tspan fill="#E6EDF3" font-weight="400">--verbose</tspan></text>
+    <text x="369.11999999999995" y="186" font-size="13" font-weight="700" fill="#00FF66">└─$ <tspan fill="#E6EDF3">whoami</tspan></text>
   </g>
-  <g class="type" style="animation-delay:2.05s"><text x="369.11999999999995" y="228" class="mono kv"><tspan fill="#00FF66">▸ </tspan><tspan fill="#58A6FF">Enfoque   :</tspan><tspan fill="#E6EDF3"> Desarrollo Web Full-Stack</tspan></text></g>
-<g class="type" style="animation-delay:2.50s"><text x="369.11999999999995" y="252" class="mono kv"><tspan fill="#00FF66">▸ </tspan><tspan fill="#58A6FF">Stack     :</tspan><tspan fill="#00FF66"> PHP · Laravel · JavaScript · MySQL</tspan></text></g>
-<g class="type" style="animation-delay:2.95s"><text x="369.11999999999995" y="276" class="mono kv"><tspan fill="#00FF66">▸ </tspan><tspan fill="#58A6FF">Proyecto  :</tspan><tspan fill="#7EE787"> Coffee.Dat — e-commerce cafetero</tspan></text></g>
-<g class="type" style="animation-delay:3.40s"><text x="369.11999999999995" y="300" class="mono kv"><tspan fill="#00FF66">▸ </tspan><tspan fill="#58A6FF">Base      :</tspan><tspan fill="#E6EDF3"> Colombia</tspan></text></g>
-<g class="type" style="animation-delay:3.85s"><text x="369.11999999999995" y="324" class="mono kv"><tspan fill="#00FF66">▸ </tspan><tspan fill="#58A6FF">Filosofía :</tspan><tspan fill="#A5D6FF"> código limpio, modular y escalable</tspan></text></g>
+  <g class="type" style="animation-delay:2.05s"><text x="369.11999999999995" y="228" class="mono kv"><tspan fill="#00FF66">▸ </tspan><tspan fill="#58A6FF">Rol       :</tspan><tspan fill="#E6EDF3"> Desarrollador Full-Stack</tspan></text></g>
+<g class="type" style="animation-delay:2.50s"><text x="369.11999999999995" y="252" class="mono kv"><tspan fill="#00FF66">▸ </tspan><tspan fill="#58A6FF">Backend   :</tspan><tspan fill="#E6EDF3"> PHP · Laravel · Python</tspan></text></g>
+<g class="type" style="animation-delay:2.95s"><text x="369.11999999999995" y="276" class="mono kv"><tspan fill="#00FF66">▸ </tspan><tspan fill="#58A6FF">Datos     :</tspan><tspan fill="#E6EDF3"> MySQL · MongoDB</tspan></text></g>
+<g class="type" style="animation-delay:3.40s"><text x="369.11999999999995" y="300" class="mono kv"><tspan fill="#00FF66">▸ </tspan><tspan fill="#58A6FF">Método    :</tspan><tspan fill="#E6EDF3"> programación asistida por IA</tspan></text></g>
+<g class="type" style="animation-delay:3.85s"><text x="369.11999999999995" y="324" class="mono kv"><tspan fill="#00FF66">▸ </tspan><tspan fill="#58A6FF">Desde     :</tspan><tspan fill="#E6EDF3"> Colombia</tspan></text></g>
   <g class="fade" style="animation-delay:4.50s">
     <text x="369.11999999999995" y="358" font-size="11.5" fill="#8B949E">✓ retrato renderizado con <tspan fill="#00FF66">3,666</tspan> caracteres de código</text>
-    <rect x="369.11999999999995" y="398" width="168" height="24" rx="12" fill="#0D1117" stroke="#238636"/>
+    <rect x="369.11999999999995" y="398" width="196" height="24" rx="12" fill="#0D1117" stroke="#238636"/>
     <circle class="dot" cx="383.11999999999995" cy="410" r="4.5" fill="#00FF66"/>
-    <text x="395.11999999999995" y="414" font-size="10.5" font-weight="700" fill="#00FF66">AVAILABLE FOR HIRE</text>
-    <text x="553.1199999999999" y="414" font-size="11.5" fill="#8B949E">status: <tspan fill="#00FF66" font-weight="700">ONLINE</tspan><tspan class="cursor" fill="#00FF66"> █</tspan></text>
+    <text x="395.11999999999995" y="414" font-size="10.5" font-weight="700" fill="#00FF66">DISPONIBLE PARA PROYECTOS</text>
+    <text x="581.1199999999999" y="414" font-size="11.5" fill="#8B949E">estado: <tspan fill="#00FF66" font-weight="700">en línea</tspan><tspan class="cursor" fill="#00FF66"> █</tspan></text>
   </g>
 </g>
 </svg>

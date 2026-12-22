@@ -5,6 +5,7 @@
 Produce:
     assets/hero.svg       retrato hecho de tokens de código + presentación tipo terminal
     assets/coffee-3d.svg  taza de café 3D girando, renderizada con caracteres ASCII
+    assets/stack.svg      tarjeta de tecnologías en un solo estilo
 
 Misma idea que tulip_bouquet.py: cada celda de la rejilla es un carácter de un
 token de código, y su color/densidad sale de la luz de la escena.
@@ -215,11 +216,11 @@ def build_hero() -> str:
     palette = "\n".join(f".p{i}{{fill:{rgb_hex(ramp(PORTRAIT_RAMP, (i + 0.5) / LEVELS))}}}" for i in range(LEVELS))
     tx = px + pw + 34
     info = [
-        ("Enfoque", "Desarrollo Web Full-Stack", WHITE),
-        ("Stack", "PHP · Laravel · JavaScript · MySQL", GREEN),
-        ("Proyecto", "Coffee.Dat — e-commerce cafetero", "#7EE787"),
-        ("Base", "Colombia", WHITE),
-        ("Filosofía", "código limpio, modular y escalable", "#A5D6FF"),
+        ("Rol", "Desarrollador Full-Stack", WHITE),
+        ("Backend", "PHP · Laravel · Python", WHITE),
+        ("Datos", "MySQL · MongoDB", WHITE),
+        ("Método", "programación asistida por IA", WHITE),
+        ("Desde", "Colombia", WHITE),
     ]
     t0 = reveal * 0.45
     body = []
@@ -232,8 +233,8 @@ def build_hero() -> str:
             f'<tspan fill="{color}"> {esc(v)}</tspan></text></g>')
     done = t0 + 0.9 + len(info) * 0.45 + 0.2
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Emanuel Cabrera — Full-Stack Developer. Retrato hecho con caracteres de código.">
-<title>Emanuel Cabrera — retrato hecho de código</title>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Enmanuel Cabrera — Full-Stack Developer. Retrato hecho con caracteres de código.">
+<title>Enmanuel Cabrera — retrato hecho de código</title>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="{BG_DARK}"/><stop offset=".5" stop-color="{BG_MID}"/><stop offset="1" stop-color="{BG_DARK}"/>
@@ -255,7 +256,7 @@ def build_hero() -> str:
 .name{{font-size:30px;font-weight:800;fill:{GREEN};letter-spacing:1.5px;animation:pulse 3.5s ease-in-out infinite}}
 @keyframes pulse{{0%,100%{{filter:drop-shadow(0 0 2px {GREEN})}}50%{{filter:drop-shadow(0 0 9px {GREEN}) drop-shadow(0 0 16px rgba(0,255,102,.35))}}}}
 .sub{{font-size:13.5px;fill:{BLUE};font-weight:600}}
-.kv{{font-size:12.5px}}
+.kv{{font-size:12.5px;white-space:pre}}
 .type{{opacity:0;animation:show .01s forwards}}
 @keyframes show{{to{{opacity:1}}}}
 .fade{{opacity:0;animation:fade .8s ease-out forwards}}
@@ -279,21 +280,21 @@ def build_hero() -> str:
 
 <g class="mono">
   <g class="fade" style="animation-delay:{t0:.2f}s">
-    <text x="{tx}" y="96" class="name">EMANUEL CABRERA</text>
-    <text x="{tx}" y="120" class="sub">// FULL-STACK DEVELOPER &amp; SOFTWARE ENGINEER</text>
+    <text x="{tx}" y="96" class="name">ENMANUEL CABRERA</text>
+    <text x="{tx}" y="120" class="sub">// DESARROLLADOR FULL-STACK · IA &amp; DATOS</text>
     <rect x="{tx}" y="131" width="{W - tx - 30}" height="2" fill="url(#rule)"/>
   </g>
   <g class="fade" style="animation-delay:{t0 + 0.45:.2f}s">
     <text x="{tx}" y="166" font-size="13" font-weight="700" fill="{GREEN}">┌──(emanuelca109@github)-[~]</text>
-    <text x="{tx}" y="186" font-size="13" font-weight="700" fill="{GREEN}">└─$ <tspan fill="#79C0FF">whoami</tspan> <tspan fill="{WHITE}" font-weight="400">--verbose</tspan></text>
+    <text x="{tx}" y="186" font-size="13" font-weight="700" fill="{GREEN}">└─$ <tspan fill="{WHITE}">whoami</tspan></text>
   </g>
   {chr(10).join(body)}
   <g class="fade" style="animation-delay:{done:.2f}s">
     <text x="{tx}" y="{228 + len(info) * 24 + 10}" font-size="11.5" fill="{GREY}">✓ retrato renderizado con <tspan fill="{GREEN}">{letters:,}</tspan> caracteres de código</text>
-    <rect x="{tx}" y="{H - 62}" width="168" height="24" rx="12" fill="#0D1117" stroke="#238636"/>
+    <rect x="{tx}" y="{H - 62}" width="196" height="24" rx="12" fill="#0D1117" stroke="#238636"/>
     <circle class="dot" cx="{tx + 14}" cy="{H - 50}" r="4.5" fill="{GREEN}"/>
-    <text x="{tx + 26}" y="{H - 46}" font-size="10.5" font-weight="700" fill="{GREEN}">AVAILABLE FOR HIRE</text>
-    <text x="{tx + 184}" y="{H - 46}" font-size="11.5" fill="{GREY}">status: <tspan fill="{GREEN}" font-weight="700">ONLINE</tspan><tspan class="cursor" fill="{GREEN}"> █</tspan></text>
+    <text x="{tx + 26}" y="{H - 46}" font-size="10.5" font-weight="700" fill="{GREEN}">DISPONIBLE PARA PROYECTOS</text>
+    <text x="{tx + 212}" y="{H - 46}" font-size="11.5" fill="{GREY}">estado: <tspan fill="{GREEN}" font-weight="700">en línea</tspan><tspan class="cursor" fill="{GREEN}"> █</tspan></text>
   </g>
 </g>
 </svg>
@@ -488,9 +489,51 @@ def build_coffee() -> str:
 """
 
 
+# ------------------------------------------------------------- tarjeta de stack
+STACK = (
+    ("backend", ("PHP", "Laravel", "Python", "Node.js")),
+    ("frontend", ("JavaScript", "Tailwind CSS", "Bootstrap", "HTML · CSS")),
+    ("datos", ("MySQL", "MongoDB", "PostgreSQL")),
+    ("ia", ("Programación asistida por IA", "Automatización")),
+    ("entorno", ("Git", "GitHub", "Linux", "VS Code", "Postman")),
+)
+
+
+def build_stack() -> str:
+    W, row_h, top = 880, 42, 66
+    H = top + len(STACK) * row_h + 16
+    rows = []
+    for i, (label, items) in enumerate(STACK):
+        y = top + i * row_h
+        x = 170
+        chips = []
+        for j, item in enumerate(items):
+            w = len(item) * 7.4 + 26
+            chips.append(f'<rect x="{x:.0f}" y="{y - 17}" width="{w:.0f}" height="26" rx="13" fill="#0f1f17" stroke="#1f6f4a"/>'
+                         f'<text x="{x + w / 2:.0f}" y="{y}" text-anchor="middle" font-size="12.5" fill="{WHITE}">{esc(item)}</text>')
+            x += w + 10
+        rows.append(f'<g class="row" style="animation-delay:{0.15 + i * 0.12:.2f}s">'
+                    f'<text x="40" y="{y}" font-size="12.5" fill="{GREEN}">▸ <tspan fill="{GREY}">{label}</tspan></text>'
+                    f'{"".join(chips)}</g>')
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Tecnologías: {esc(', '.join(i for _, its in STACK for i in its))}">
+<title>Stack tecnológico</title>
+<defs><linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{BG_DARK}"/><stop offset=".5" stop-color="{BG_MID}"/><stop offset="1" stop-color="{BG_DARK}"/></linearGradient></defs>
+<style>
+text{{font-family:{FONT}}}
+.row{{opacity:0;animation:in .6s ease-out forwards}}
+@keyframes in{{from{{opacity:0;transform:translateX(-8px)}}to{{opacity:1;transform:none}}}}
+@media (prefers-reduced-motion: reduce){{.row{{animation:none;opacity:1}}}}
+</style>
+<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="14" fill="url(#sbg)" stroke="#30363D" stroke-width="1.5"/>
+<text x="40" y="34" font-size="12" fill="{GREY}">~/stack <tspan fill="{GREEN}">$</tspan> ls --herramientas</text>
+{chr(10).join(rows)}
+</svg>
+"""
+
+
 def main() -> None:
     out = ROOT / "assets"
-    for name, build in (("hero.svg", build_hero), ("coffee-3d.svg", build_coffee)):
+    for name, build in (("hero.svg", build_hero), ("coffee-3d.svg", build_coffee), ("stack.svg", build_stack)):
         svg = build()
         (out / name).write_text(svg, encoding="utf-8")
         print(f"{name}: {len(svg.encode()) / 1024:.0f} KB")
