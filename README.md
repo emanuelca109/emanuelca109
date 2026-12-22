@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Tarjeta Principal / Banner Hero Terminal -->
-<img src="https://raw.githubusercontent.com/emanuelca109/emanuelca109/main/profile-card.svg" width="100%" alt="Emanuel Cabrera - Profile Card" />
+<!-- Hero: retrato hecho 100% con caracteres de código (generado con tools/code_art.py) -->
+<img src="assets/hero.svg" width="100%" alt="Emanuel Cabrera — Full-Stack Developer. Retrato renderizado con caracteres de código" />
 
 </div>
 
@@ -100,6 +100,14 @@
 <!-- Sección de Proyectos Destacados -->
 <h3 align="center"><code>[ // PROYECTOS_DESTACADOS ]</code></h3>
 
+<div align="center">
+  <a href="https://github.com/emanuelca109/laravel_coffee">
+    <img src="assets/coffee-3d.svg" width="100%" alt="Coffee.Dat — taza de café 3D renderizada con caracteres ASCII" />
+  </a>
+</div>
+
+<br/>
+
 <table align="center" width="100%">
   <tr>
     <td width="50%" valign="top">
@@ -185,6 +193,8 @@
 </div>
 
 <br/>
+
+<p align="center"><sub><code>// el retrato y la taza de este perfil están dibujados solo con texto — ver <a href="tools/code_art.py">tools/code_art.py</a></code></sub></p>
 
 <!-- Footer con Ola Neón Esmeralda -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF66,100:0D1117&height=110&section=footer&animation=fadeIn" width="100%" />
